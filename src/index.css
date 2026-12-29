@@ -1,0 +1,4 @@
+/* Base mínima — o visual inteiro vive em App.css */
+html { color-scheme: light; }
+body { margin: 0; }
+#root { min-height: 100svh; }
